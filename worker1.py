@@ -153,6 +153,8 @@ def process_tile(image, transform="grayscale", params=None):
             color_levels = np.clip(np.digitize(indices, divider), 0, levels)
             palette = quantiz[color_levels]
             return palette[image].astype(np.uint8)
+        elif transform == "invert":
+            return cv2.bitwise_not(image)
 
         else:
             return cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)

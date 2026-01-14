@@ -88,7 +88,6 @@ def check_broker_status():
 
 
 def split_image(img, tile_size=DEFAULT_TILE_SIZE):
-    """Split image into non-overlapping tiles."""
     h, w = img.shape[:2]
     tiles = []
 
